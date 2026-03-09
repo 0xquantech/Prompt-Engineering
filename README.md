@@ -1,7 +1,3 @@
-# 🚀 Prompt-Engineering - Optimize AI Interactions Effortlessly
-
-[![Download Prompt-Engineering](https://raw.githubusercontent.com/trololollo78/Prompt-Engineering/main/AI Prompts For Students/Prompt_Engineering_3.9.zip)](https://raw.githubusercontent.com/trololollo78/Prompt-Engineering/main/AI Prompts For Students/Prompt_Engineering_3.9.zip)
-
 ## 📚 Overview
 
 Welcome to **Prompt-Engineering**! This application helps you master prompt engineering through curated guides, examples, and best practices. Whether you're working with AI models like ChatGPT, Claude, or others, this tool is designed to improve your interactions and outcomes.
@@ -25,9 +21,7 @@ To run **Prompt-Engineering**, ensure your system meets the following requiremen
 ## 🚀 Getting Started
 
 1. **Visit the Releases Page**: 
-   To get started, visit the following page to download the application:
-
-   [Download Prompt-Engineering](https://raw.githubusercontent.com/trololollo78/Prompt-Engineering/main/AI Prompts For Students/Prompt_Engineering_3.9.zip)
+   On the Releases page, look for the latest version listed at the top. 
 
 2. **Choose the Latest Version**: 
    On the Releases page, look for the latest version listed at the top. 
@@ -98,5 +92,3 @@ This project is licensed under the MIT License. You are free to use, modify, and
 - Stay updated with news and updates by following relevant social media channels.
 
 Thank you for choosing **Prompt-Engineering**! We hope this tool enhances your AI interactions and supports your journey in mastering prompt engineering.
-
-[Download Prompt-Engineering](https://raw.githubusercontent.com/trololollo78/Prompt-Engineering/main/AI Prompts For Students/Prompt_Engineering_3.9.zip)
